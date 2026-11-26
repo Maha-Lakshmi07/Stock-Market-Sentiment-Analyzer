@@ -1,0 +1,10 @@
+streamlit
+pandas
+yfinance
+feedparser
+transformers
+torch
+scikit-learn
+joblib
+matplotlib
+requests
